@@ -6,7 +6,7 @@ website:
   title: "tidycensus R Tutorials"
   sidebar:
     style: "docked"
-    collapse-level: 1
+    #collapse-level: 1
     search: true   
     contents:
       - href: tidycensus_intro.qmd
