@@ -1,0 +1,27 @@
+---
+title: "Homepage"
+format: html
+---
+
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "tidycensus R Tutorials"
+  sidebar:
+    style: "docked"
+    collapse-level: 1
+    search: true   
+    contents:
+      - href: tidycensus_intro.qmd
+      - href: tidycensus_querying.qmd
+      - href: tidycensus_merging.qmd
+      - href: tidycensus_mapping.qmd
+
+      
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
